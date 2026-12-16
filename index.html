@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manikaran Restro — Jagatpura, Jaipur | Party Booking & Dining</title>
+<meta name="description" content="Manikaran Restro near VIT Campus, Jagatpura, Jaipur. Birthday, kitty, anniversary and theme parties. Delicious food, great ambience, memorable experience.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+:root{--maroon:#4a0e12;--deep:#2b0609;--gold:#d9a441;--gold2:#f3d08a;--cream:#fff7e8;--ink:#2a1a12}
+body{font-family:Manrope,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden}
+h1,h2,h3,.serif{font-family:Fraunces,serif}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+.topbar{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:rgba(43,6,9,.82);backdrop-filter:blur(14px);color:var(--cream)}
+.logo{font-family:Fraunces,serif;font-weight:900;letter-spacing:.04em;font-size:19px}.logo span{color:var(--gold)}
+.logo small{display:block;font-family:Manrope;font-size:9px;letter-spacing:.32em;color:var(--gold2);font-weight:700}
+nav.desk{display:none;gap:26px;font-weight:700;font-size:14px}nav.desk a:hover{color:var(--gold2)}
+.bookbtn{background:linear-gradient(135deg,var(--gold),#b97e1e);color:#2b0609;font-weight:800;padding:10px 18px;border-radius:999px;font-size:14px;box-shadow:0 8px 24px rgba(217,164,65,.4)}
+.hero{min-height:100svh;position:relative;display:flex;align-items:flex-end;color:#fff;background:linear-gradient(180deg,rgba(43,6,9,.25),rgba(43,6,9,.92) 78%),url('img/hero.jpg') center/cover}
+.hero-in{padding:120px 22px 110px;max-width:1100px;margin:auto;width:100%}
+.eyebrow{letter-spacing:.34em;font-size:11px;font-weight:800;color:var(--gold2);text-transform:uppercase}
+.hero h1{font-size:clamp(44px,11vw,96px);line-height:.98;font-weight:900;margin:14px 0}
+.hero h1 em{color:var(--gold);font-style:italic}
+.hero p{font-size:clamp(16px,4.4vw,21px);max-width:560px;color:#ffeeda;line-height:1.55}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{padding:15px 26px;border-radius:999px;font-weight:800;font-size:15px;transition:.25s}
+.btn:active{transform:scale(.96)}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#2b0609;box-shadow:0 12px 32px rgba(217,164,65,.45)}
+.btn-ghost{border:1.5px solid rgba(255,247,232,.65);color:#fff}
+.sample{font-size:11px;opacity:.75;margin-top:16px}
+.marquee{background:var(--maroon);color:var(--gold2);overflow:hidden;padding:13px 0;font-family:Fraunces,serif;font-weight:700;letter-spacing:.14em;white-space:nowrap}
+.marquee div{display:inline-block;animation:mq 26s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:64px 22px;max-width:1100px;margin:auto}
+.sec-eyebrow{letter-spacing:.3em;font-size:11px;font-weight:800;color:#b97e1e;text-transform:uppercase}
+h2{font-size:clamp(32px,8vw,54px);line-height:1.05;margin:10px 0 14px;color:var(--maroon)}
+.lead{color:#5c4636;line-height:1.65;max-width:640px}
+.grid{display:grid;gap:18px;margin-top:30px}
+.card{background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 18px 44px rgba(74,14,18,.13);transition:.3s;cursor:pointer}
+.card:active{transform:scale(.98)}
+.card img{height:210px;width:100%;object-fit:cover}
+.card .in{padding:20px}.card h3{font-size:24px;color:var(--maroon);margin-bottom:6px}
+.card p{color:#6b5240;line-height:1.55;font-size:15px}
+.tag{display:inline-block;background:#fbeecd;color:#8a5c10;font-weight:800;font-size:11px;letter-spacing:.12em;padding:5px 11px;border-radius:999px;margin-bottom:10px;text-transform:uppercase}
+.more{color:#b97e1e;font-weight:800;margin-top:12px;display:inline-block}
+.dark{background:radial-gradient(900px 500px at 80% -10%,#7a1a20,var(--deep));color:var(--cream);max-width:none}
+.dark .wrap{max-width:1100px;margin:auto}.dark h2{color:#fff}.dark .lead{color:#f0dcc0}
+.menuitem{display:flex;justify-content:space-between;gap:16px;padding:17px 4px;border-bottom:1px dashed rgba(217,164,65,.4)}
+.menuitem h3{font-size:20px}.menuitem p{color:#e8d3b4;font-size:14px;margin-top:3px;line-height:1.5}
+.price{color:var(--gold);font-weight:800;white-space:nowrap}
+.note{font-size:13px;color:#d9c39c;margin-top:16px;line-height:1.6}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.gal img{border-radius:18px;height:180px;width:100%;object-fit:cover}
+.gal img:first-child{grid-column:1/-1;height:260px}
+form{background:#fff;border-radius:26px;padding:26px;box-shadow:0 22px 54px rgba(74,14,18,.16);margin-top:28px}
+label{font-weight:800;font-size:13px;letter-spacing:.06em;color:var(--maroon);display:block;margin:16px 0 7px}
+input,select{width:100%;padding:15px;border:1.5px solid #ead9bd;border-radius:14px;font:inherit;background:#fffdf7}
+.wa{width:100%;margin-top:22px;background:#1faa55;color:#fff;border:0;padding:17px;border-radius:999px;font:inherit;font-weight:800;font-size:16px;cursor:pointer;box-shadow:0 14px 34px rgba(31,170,85,.35)}
+.wa:active{transform:scale(.98)}
+.view{display:none}.view.on{display:block;animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.reveal{opacity:0;transform:translateY(26px);transition:.7s cubic-bezier(.2,.7,.2,1)}
+.reveal.vis{opacity:1;transform:none}
+footer{background:var(--deep);color:#e8d3b4;padding:52px 22px 120px;text-align:center}
+footer .serif{font-size:30px;color:#fff}footer p{margin-top:10px;line-height:1.7;font-size:14px}
+.bottomnav{position:fixed;left:14px;right:14px;bottom:14px;z-index:50;background:rgba(43,6,9,.92);backdrop-filter:blur(14px);border-radius:22px;display:flex;justify-content:space-around;padding:11px 6px;box-shadow:0 18px 44px rgba(0,0,0,.35)}
+.bottomnav a{color:#f0dcc0;font-size:11px;font-weight:800;text-align:center;letter-spacing:.04em}
+.bottomnav a b{display:block;font-size:18px;margin-bottom:2px}
+.bottomnav a.act{color:var(--gold)}
+@media(min-width:820px){nav.desk{display:flex}.bottomnav{display:none}.grid{grid-template-columns:repeat(3,1fr)}.gal{grid-template-columns:repeat(4,1fr)}.gal img:first-child{grid-column:span 2;height:300px}.gal img{height:300px}section{padding:90px 32px}footer{padding-bottom:60px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<header class="topbar"><a class="logo" href="#home">MANIKARAN <span>RESTRO</span><small>GOOD SOUL · GOOD MOOD</small></a>
+<nav class="desk"><a href="#party">Parties</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="bookbtn" href="#book">Book a Party</a></header>
+
+<main>
+<div class="view" id="v-home">
+<div class="hero"><div class="hero-in">
+<div class="eyebrow">Now Open · Near VIT Campus, Jagatpura, Jaipur</div>
+<h1>Where Jaipur<br>comes to <em>celebrate.</em></h1>
+<p>Birthday, kitty, anniversary and theme parties — delicious food, great ambience and a memorable experience, under one roof.</p>
+<div class="cta"><a class="btn btn-gold" href="#book">Book Your Party →</a><a class="btn btn-ghost" href="#menu">See the Menu</a></div>
+<div class="sample">Concept preview — sample photos shown. Real photos will be added from the restaurant.</div>
+</div></div>
+<div class="marquee"><div>BIRTHDAY PARTY ✦ KITTY PARTY ✦ ANNIVERSARY ✦ THEME PARTY ✦ COUPLE PARTY ✦ PROPOSAL PARTY ✦&nbsp;BIRTHDAY PARTY ✦ KITTY PARTY ✦ ANNIVERSARY ✦ THEME PARTY ✦ COUPLE PARTY ✦ PROPOSAL PARTY ✦&nbsp;</div></div>
+<section><div class="sec-eyebrow reveal">Celebrations</div><h2 class="reveal">Every occasion,<br>beautifully hosted.</h2>
+<p class="lead reveal">Opened on 14 December 2026 near VIT Campus, Jagatpura. Pick your celebration — tap any card to see details and book your date.</p>
+<div class="grid" id="partyCards"></div></section>
+<section class="dark"><div class="wrap"><div class="sec-eyebrow reveal">From the kitchen</div><h2 class="reveal">Food worth<br>gathering for.</h2>
+<p class="lead reveal">A glimpse of the flavours — the full menu with the restaurant's real dishes and prices will be added here.</p>
+<div id="menuPreview"></div>
+<a class="btn btn-gold" href="#menu" style="display:inline-block;margin-top:26px">Full Menu →</a></div></section>
+<section><div class="sec-eyebrow reveal">Visit us</div><h2 class="reveal">Near VIT Campus,<br>Jagatpura, Jaipur</h2>
+<p class="lead reveal">By OBS Group. For party bookings and enquiries, reach the restaurant on 77409 39201 · 83879 56093 · 83021 60910.</p>
+<div class="cta"><a class="btn btn-gold" href="#book">Check Your Date →</a><a class="btn btn-ghost" href="#contact" style="color:var(--maroon);border-color:#d9c39c">Contact Details</a></div>
+</section></div>
+
+<div class="view" id="v-party"><section style="padding-top:120px"><div class="sec-eyebrow">Party Booking</div><h2>Choose your celebration</h2>
+<p class="lead">Tap a party type to see what is included, then send your date enquiry on WhatsApp.</p>
+<div class="grid" id="partyCards2"></div></section></div>
+
+<div class="view" id="v-detail"><section style="padding-top:120px" id="detailBox"></section></div>
+
+<div class="view" id="v-menu"><section class="dark" style="padding-top:120px"><div class="wrap"><div class="sec-eyebrow">Menu</div><h2>Menu highlights</h2>
+<p class="lead">Sample menu for this concept preview. The restaurant's real menu and prices will replace this before launch.</p>
+<div id="menuFull"></div><p class="note">Prices shown are sample prices for preview only.</p></div></section></div>
+
+<div class="view" id="v-gallery"><section style="padding-top:120px"><div class="sec-eyebrow">Gallery</div><h2>The Manikaran mood</h2>
+<p class="lead">Sample photos for this concept preview — real restaurant photos will be added.</p>
+<div class="gal">
+<img src="img/hero.jpg" alt="Restaurant ambience sample">
+<img src="img/celebrate.jpg" alt="Dining sample">
+<img src="img/birthday.jpg" alt="Party sample">
+<img src="img/couple.jpg" alt="Fine dining sample">
+<img src="img/celebrate.jpg" alt="Celebration sample">
+</div></section></div>
+
+<div class="view" id="v-about"><section style="padding-top:120px"><div class="sec-eyebrow">About</div><h2>Good soul.<br>Good mood.</h2>
+<p class="lead">Manikaran Restro opened its doors on 14 December 2026 near VIT Campus, Jagatpura, Jaipur, by OBS Group — with one promise: delicious food, great ambience and a memorable experience for every guest who walks in.</p>
+<p class="lead" style="margin-top:16px">From birthday and kitty parties to anniversaries, theme parties and proposals, the space is made for celebrations big and small.</p>
+<div class="cta"><a class="btn btn-gold" href="#book">Book a Celebration →</a></div></section></div>
+
+<div class="view" id="v-book"><section style="padding-top:120px"><div class="sec-eyebrow">Party Booking</div><h2>Check your date</h2>
+<p class="lead">Fill this in and send your enquiry on WhatsApp in one tap.</p>
+<form id="bookForm">
+<label>Your name</label><input id="fName" placeholder="e.g. Rahul Sharma" autocomplete="name">
+<label>Party type</label><select id="fType"><option>Birthday Party</option><option>Kitty Party</option><option>Anniversary Party</option><option>Theme Party</option><option>Couple Party</option><option>Proposal Party</option><option>Other Celebration</option></select>
+<label>Date</label><input id="fDate" type="date">
+<label>Guests (approx)</label><input id="fGuests" type="number" min="1" placeholder="e.g. 40">
+<button class="wa" type="submit">Send Enquiry on WhatsApp →</button>
+</form></section></div>
+
+<div class="view" id="v-contact"><section style="padding-top:120px"><div class="sec-eyebrow">Contact</div><h2>Find us in Jagatpura</h2>
+<p class="lead"><strong>Manikaran Restro</strong><br>Near VIT Campus, Jagatpura, Jaipur<br>By OBS Group</p>
+<p class="lead" style="margin-top:18px"><strong>Restaurant numbers</strong><br>77409 39201<br>83879 56093<br>83021 60910</p>
+<div class="cta"><a class="btn btn-gold" href="#book">Party Enquiry →</a><a class="btn btn-ghost" href="#gallery" style="color:var(--maroon);border-color:#d9c39c">See Gallery</a></div>
+</section></div>
+</main>
+
+<footer><div class="serif">Manikaran Restro</div>
+<p>Near VIT Campus, Jagatpura, Jaipur · By OBS Group<br>Delicious Food · Great Ambience · Memorable Experience</p>
+<p style="opacity:.6;font-size:12px">Concept preview website. Sample photos and sample menu shown.</p></footer>
+
+<nav class="bottomnav">
+<a href="#home" data-r="home"><b>⌂</b>Home</a>
+<a href="#party" data-r="party"><b>✦</b>Parties</a>
+<a href="#menu" data-r="menu"><b>☰</b>Menu</a>
+<a href="#gallery" data-r="gallery"><b>▦</b>Gallery</a>
+<a href="#book" data-r="book"><b>✓</b>Book</a>
+</nav>
+
+<script>
+const PARTIES=[
+{id:'birthday',name:'Birthday Party',tag:'Most loved',img:'img/birthday.jpg',desc:'Cake, decor and a hall full of your favourite people.',detail:'A birthday setup with themed decoration, cake table, music and a menu your guests will remember. Tell us the date and guest count — we will confirm availability on WhatsApp.'},
+{id:'kitty',name:'Kitty Party',tag:'Ladies special',img:'img/kitty.jpg',desc:'Good food, great company, zero hosting stress.',detail:'A relaxed kitty party setting with comfortable seating, snacks and mains served fresh, so the host can enjoy the afternoon too.'},
+{id:'anniversary',name:'Anniversary Party',tag:'For couples',img:'img/anniversary.jpg',desc:'Celebrate your years together in warm ambience.',detail:'An anniversary celebration with elegant table setting, a special cake moment and dinner for family and close friends.'},
+{id:'theme',name:'Theme Party',tag:'Your idea, our space',img:'img/theme.jpg',desc:'Pick a theme — we set the mood around it.',detail:'From retro to royal, bring your theme idea and the space, food and ambience will be arranged around it.'},
+{id:'couple',name:'Couple Party',tag:'Intimate',img:'img/couple.jpg',desc:'A quiet corner, a special table, just the two of you.',detail:'A cosy couple celebration with a reserved table and a menu made for sharing.'},
+{id:'proposal',name:'Proposal Party',tag:'The big question',img:'img/proposal.jpg',desc:'Ask the question where the answer feels magical.',detail:'A proposal setup with decoration, cake and a private corner for the moment — planned quietly with you on WhatsApp.'}];
+const MENU=[
+['Paneer Tikka Angara','Smoky char-grilled cottage cheese, mint chutney','₹289'],
+['Dal Manikaran','Slow-cooked black dal, white butter','₹249'],
+['Subz Dum Biryani','Sealed handi biryani, raita and salan','₹269'],
+['Hakka Noodles','Wok-tossed noodles, crunchy vegetables','₹199'],
+['Masala Dosa','Crisp dosa, spiced potato, sambar','₹149'],
+['Virgin Mint Mojito','Mint, lime and soda — party favourite','₹129']];
+function card(p){return `<article class="card reveal" onclick="location.hash='#party-${p.id}'"><img src="${p.img}" alt="${p.name} sample photo"><div class="in"><span class="tag">${p.tag}</span><h3>${p.name}</h3><p>${p.desc}</p><span class="more">See details →</span></div></article>`}
+document.getElementById('partyCards').innerHTML=PARTIES.slice(0,3).map(card).join('');
+document.getElementById('partyCards2').innerHTML=PARTIES.map(card).join('');
+function menuHTML(n){return MENU.slice(0,n).map(m=>`<div class="menuitem reveal"><div><h3>${m[0]}</h3><p>${m[1]}</p></div><div class="price">${m[2]}</div></div>`).join('')}
+document.getElementById('menuPreview').innerHTML=menuHTML(3);
+document.getElementById('menuFull').innerHTML=menuHTML(6);
+const views=['home','party','menu','gallery','about','book','contact'];
+function route(){
+ let h=(location.hash||'#home').slice(1); let v=h;
+ if(h.startsWith('party-')){const p=PARTIES.find(x=>x.id===h.slice(6))||PARTIES[0];
+  document.getElementById('detailBox').innerHTML=`<a href="#party" style="font-weight:800;color:#b97e1e">← All parties</a><h2 style="margin-top:16px">${p.name}</h2><img src="${p.img}" alt="${p.name} sample photo" style="border-radius:24px;height:300px;width:100%;object-fit:cover"><p class="lead" style="margin-top:20px">${p.detail}</p><p class="sample" style="color:#8a715c">Sample photo — real photos will be added.</p><div class="cta"><a class="btn btn-gold" href="#book" onclick="document.getElementById('fType').value='${p.name}'">Book This Party →</a><a class="btn btn-ghost" href="#menu" style="color:var(--maroon);border-color:#d9c39c">See Menu</a></div>`;
+  v='detail';}
+ if(!views.includes(v)&&v!=='detail')v='home';
+ document.querySelectorAll('.view').forEach(el=>el.classList.remove('on'));
+ document.getElementById('v-'+v).classList.add('on');
+ document.querySelectorAll('.bottomnav a').forEach(a=>a.classList.toggle('act',a.dataset.r===v||(v==='detail'&&a.dataset.r==='party')));
+ window.scrollTo({top:0}); observe();
+}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('vis')}),{threshold:.12});
+function observe(){document.querySelectorAll('.reveal:not(.vis)').forEach(el=>io.observe(el))}
+window.addEventListener('hashchange',route); route();
+document.getElementById('bookForm').addEventListener('submit',e=>{e.preventDefault();
+ const name=document.getElementById('fName').value.trim()||'Guest';
+ const type=document.getElementById('fType').value;
+ const date=document.getElementById('fDate').value||'date to confirm';
+ const guests=document.getElementById('fGuests').value||'—';
+ const msg=`Hello Manikaran Restro, I am ${name}. I want to enquire about a ${type} on ${date} for approx ${guests} guests. Please share availability and details.`;
+ window.open('https://wa.me/919235039317?text='+encodeURIComponent(msg),'_blank');});
+</script></body></html>
